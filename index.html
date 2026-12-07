@@ -3,14 +3,33 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>codedata5 — Websites & Apps, Engineered</title>
-  <meta name="description" content="codedata5 designs and develops fast, beautiful websites and mobile apps for ambitious businesses.">
+  <title>codedata5: fixed-price websites, web apps and Android apps</title>
+  <meta name="description" content="codedata5 builds booking-ready websites, Spring Boot + React web apps and Android apps for small businesses and startups. Fixed prices, a written scope, and you own the code.">
+  <link rel="canonical" href="https://codedata5.in/">
   <meta name="theme-color" content="#0b0b0f">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://codedata5.in/">
+  <meta property="og:title" content="codedata5: fixed-price websites, web apps and Android apps">
+  <meta property="og:description" content="Booking-ready websites, web apps and Android apps. Fixed price, written scope, you own the code.">
+  <meta name="twitter:card" content="summary">
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230b0b0f'/%3E%3Crect x='6' y='6' width='12' height='12' fill='%23d4ff3a'/%3E%3Ccircle cx='20' cy='20' r='9' fill='%23ff5b3a'/%3E%3Ctext x='20' y='24.5' font-family='Arial' font-weight='900' font-size='13' text-anchor='middle' fill='%230b0b0f'%3E5%3C/text%3E%3C/svg%3E">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ProfessionalService",
+    "name": "codedata5",
+    "url": "https://codedata5.in/",
+    "email": "ceocodedata@gmail.com",
+    "description": "Fixed-price websites, Spring Boot + React web apps, Android apps and code security audits.",
+    "areaServed": "IN",
+    "priceRange": "₹19,999–₹2,49,000+",
+    "knowsAbout": ["Java", "Spring Boot", "React", "TypeScript", "Android", "PostgreSQL", "Web security"]
+  }
+  </script>
 </head>
 <body>
 
@@ -22,8 +41,9 @@
     </a>
     <nav class="nav-links" id="navLinks">
       <a href="#services">Services</a>
-      <a href="#process">Process</a>
-      <a href="#why">Why us</a>
+      <a href="#pricing">Pricing</a>
+      <a href="#work">Work</a>
+      <a href="#faq">FAQ</a>
       <a href="#contact" class="btn btn-small">Start a project</a>
     </nav>
     <button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false">
@@ -35,21 +55,22 @@
     <!-- ============ HERO ============ -->
     <section class="hero">
       <div class="hero-copy">
-        <p class="eyebrow"><span class="dot"></span> Web &amp; App Development Studio</p>
+        <p class="eyebrow"><span class="dot"></span> Web &amp; Android development studio</p>
         <h1>
-          We turn ideas into
+          Booking-ready
           <span class="hl">websites</span> &amp;
-          <span class="hl hl-alt">apps</span>
-          people love.
+          <span class="hl hl-alt">apps</span>,
+          at a fixed price.
         </h1>
         <p class="lead">
-          codedata<span class="b5">5</span> is a design-driven engineering studio. We plan, design and build
-          fast, scalable digital products, from your first landing page to a full
-          mobile platform.
+          codedata<span class="b5">5</span> is a small, engineer-led studio. We build websites with
+          bookings and payments, Spring Boot + React web apps and Android apps. You get a written
+          scope and a fixed quote before we start, you talk to the engineer who writes the code,
+          and you own the code at the end.
         </p>
         <div class="hero-cta">
-          <a href="#contact" class="btn">Let’s build together <span aria-hidden="true">→</span></a>
-          <a href="#services" class="btn btn-ghost">Explore services</a>
+          <a href="#contact" class="btn">Get a fixed quote <span aria-hidden="true">→</span></a>
+          <a href="#pricing" class="btn btn-ghost">See prices</a>
         </div>
       </div>
 
@@ -65,15 +86,14 @@
         <svg class="shape s-hex" data-depth="0.8" viewBox="0 0 100 100"><polygon points="50,3 93,27 93,73 50,97 7,73 7,27" /></svg>
 
         <div class="code-card" data-depth="0.2">
-          <div class="code-bar"><i></i><i></i><i></i><span>app.tsx</span></div>
-<pre><code><span class="k">const</span> <span class="v">project</span> = {
-  client: <span class="s">"you"</span>,
-  platform: [<span class="s">"web"</span>, <span class="s">"ios"</span>, <span class="s">"android"</span>],
-  design: <span class="s">"bold"</span>,
-  speed: <span class="n">100</span>,
-};
-
-<span class="k">await</span> codedata<span class="n">5</span>.<span class="f">ship</span>(project);<span class="caret"></span></code></pre>
+          <div class="code-bar"><i></i><i></i><i></i><span>Project.java</span></div>
+<pre><code><span class="k">var</span> <span class="v">project</span> = <span class="k">new</span> <span class="f">Project</span>(
+  <span class="s">"your business"</span>,
+  <span class="v">List</span>.<span class="f">of</span>(<span class="s">"web"</span>, <span class="s">"android"</span>),
+  <span class="v">Price</span>.<span class="f">fixed</span>(),
+  <span class="v">Owner</span>.<span class="v">YOU</span>
+);
+codedata<span class="n">5</span>.<span class="f">ship</span>(project);<span class="caret"></span></code></pre>
         </div>
       </div>
     </section>
@@ -81,15 +101,15 @@
     <!-- ============ MARQUEE ============ -->
     <div class="marquee" aria-label="Technologies we use">
       <div class="marquee-track">
-        <span>React</span><i>◆</i><span>Next.js</span><i>●</i><span>Flutter</span><i>▲</i>
-        <span>Swift</span><i>■</i><span>Kotlin</span><i>◆</i><span>Node.js</span><i>●</i>
-        <span>TypeScript</span><i>▲</i><span>Firebase</span><i>■</i><span>AWS</span><i>◆</i>
-        <span>Figma</span><i>●</i><span>PostgreSQL</span><i>▲</i><span>Tailwind</span><i>■</i>
+        <span>Java</span><i>◆</i><span>Spring Boot</span><i>●</i><span>React</span><i>▲</i>
+        <span>TypeScript</span><i>■</i><span>Android</span><i>◆</i><span>Capacitor</span><i>●</i>
+        <span>PostgreSQL</span><i>▲</i><span>Supabase</span><i>■</i><span>Docker</span><i>◆</i>
+        <span>Python</span><i>●</i><span>Razorpay</span><i>▲</i><span>Figma</span><i>■</i>
         <!-- duplicate for seamless loop -->
-        <span>React</span><i>◆</i><span>Next.js</span><i>●</i><span>Flutter</span><i>▲</i>
-        <span>Swift</span><i>■</i><span>Kotlin</span><i>◆</i><span>Node.js</span><i>●</i>
-        <span>TypeScript</span><i>▲</i><span>Firebase</span><i>■</i><span>AWS</span><i>◆</i>
-        <span>Figma</span><i>●</i><span>PostgreSQL</span><i>▲</i><span>Tailwind</span><i>■</i>
+        <span aria-hidden="true">Java</span><i>◆</i><span aria-hidden="true">Spring Boot</span><i>●</i><span aria-hidden="true">React</span><i>▲</i>
+        <span aria-hidden="true">TypeScript</span><i>■</i><span aria-hidden="true">Android</span><i>◆</i><span aria-hidden="true">Capacitor</span><i>●</i>
+        <span aria-hidden="true">PostgreSQL</span><i>▲</i><span aria-hidden="true">Supabase</span><i>■</i><span aria-hidden="true">Docker</span><i>◆</i>
+        <span aria-hidden="true">Python</span><i>●</i><span aria-hidden="true">Razorpay</span><i>▲</i><span aria-hidden="true">Figma</span><i>■</i>
       </div>
     </div>
 
@@ -97,7 +117,7 @@
     <section class="section" id="services">
       <div class="section-head reveal">
         <p class="eyebrow"><span class="dot"></span> What we do</p>
-        <h2>Everything you need to <br>launch &amp; grow online.</h2>
+        <h2>Websites that take bookings, <br>apps that do the work.</h2>
       </div>
 
       <div class="cards">
@@ -108,20 +128,9 @@
             <circle cx="13" cy="17" r="1.6" /><circle cx="19" cy="17" r="1.6" />
             <polygon class="fill" points="22,44 32,30 42,44" />
           </svg>
-          <h3>Web Development</h3>
-          <p>Marketing sites, web apps and e-commerce built with modern frameworks, blazing fast and SEO-ready.</p>
+          <h3>Business websites</h3>
+          <p>Mobile-first sites for clinics, tutors, travel operators, shops and studios: bookings, Razorpay payments, WhatsApp chat and your Google Business Profile set up.</p>
           <span class="card-num">01</span>
-        </article>
-
-        <article class="card reveal" style="--c: var(--coral)">
-          <svg class="card-icon" viewBox="0 0 64 64" aria-hidden="true">
-            <rect x="18" y="4" width="28" height="56" rx="5" />
-            <line x1="28" y1="10" x2="36" y2="10" />
-            <circle class="fill" cx="32" cy="34" r="8" />
-          </svg>
-          <h3>Mobile Apps</h3>
-          <p>Native and cross-platform iOS &amp; Android apps with smooth interactions and reliable performance.</p>
-          <span class="card-num">02</span>
         </article>
 
         <article class="card reveal" style="--c: var(--violet)">
@@ -130,8 +139,19 @@
             <rect class="fill" x="28" y="30" width="26" height="26" />
             <line x1="8" y1="58" x2="20" y2="46" />
           </svg>
-          <h3>UI / UX Design</h3>
-          <p>Research-backed interfaces and design systems that look striking and feel effortless to use.</p>
+          <h3>Web apps &amp; MVPs</h3>
+          <p>Spring Boot + React + PostgreSQL: logins and roles, admin panels, payments and email, deployed with Docker to your own cloud account.</p>
+          <span class="card-num">02</span>
+        </article>
+
+        <article class="card reveal" style="--c: var(--coral)">
+          <svg class="card-icon" viewBox="0 0 64 64" aria-hidden="true">
+            <rect x="18" y="4" width="28" height="56" rx="5" />
+            <line x1="28" y1="10" x2="36" y2="10" />
+            <circle class="fill" cx="32" cy="34" r="8" />
+          </svg>
+          <h3>Android apps</h3>
+          <p>React + Capacitor apps with native modules where needed, push notifications and payments, released on Google Play under your account.</p>
           <span class="card-num">03</span>
         </article>
 
@@ -142,11 +162,72 @@
             <line x1="32" y1="32" x2="32" y2="60" />
             <circle class="fill" cx="32" cy="32" r="5" />
           </svg>
-          <h3>Cloud &amp; Backend</h3>
-          <p>Secure APIs, databases and cloud infrastructure that scale from your first user to your millionth.</p>
+          <h3>Code &amp; security audits</h3>
+          <p>A review of your Spring Boot, React or AI-built app: logins and access control, leaked secrets, OWASP Top 10 and database rules, with a ranked fix list.</p>
           <span class="card-num">04</span>
         </article>
       </div>
+    </section>
+
+    <!-- ============ PRICING ============ -->
+    <section class="section" id="pricing">
+      <div class="section-head reveal">
+        <p class="eyebrow"><span class="dot"></span> Pricing</p>
+        <h2>Fixed prices, <br>written before we start.</h2>
+      </div>
+
+      <div class="prices">
+        <article class="price reveal" style="--c: var(--lime)">
+          <h3>Launch Site</h3>
+          <p class="amount">₹24,999</p>
+          <p class="when">7–10 working days</p>
+          <ul>
+            <li>Up to 5 pages, custom design, mobile-first</li>
+            <li>Contact form and WhatsApp chat button</li>
+            <li>Google Business Profile, basic SEO, analytics</li>
+            <li>2 revision rounds, 30-day bug fixes</li>
+          </ul>
+        </article>
+        <article class="price reveal featured" style="--c: var(--coral)">
+          <h3>Booking &amp; Payments Site</h3>
+          <p class="amount">₹59,999</p>
+          <p class="when">15–20 working days</p>
+          <ul>
+            <li>Everything in Launch Site, up to 10 pages</li>
+            <li>Online bookings or appointments</li>
+            <li>Razorpay payments and an admin panel</li>
+            <li>Email and WhatsApp alerts, privacy policy</li>
+          </ul>
+        </article>
+        <article class="price reveal" style="--c: var(--violet)">
+          <h3>Web App MVP</h3>
+          <p class="amount"><small>from</small> ₹2,49,000</p>
+          <p class="when">6–8 weeks</p>
+          <ul>
+            <li>Written scope and a clickable prototype first</li>
+            <li>Spring Boot + React + PostgreSQL</li>
+            <li>Logins, roles, payments, admin panel</li>
+            <li>Docker deploy, tests, code and IP handed over</li>
+          </ul>
+        </article>
+        <article class="price reveal" style="--c: var(--sky)">
+          <h3>Code &amp; Security Audit</h3>
+          <p class="amount">₹19,999</p>
+          <p class="when">5 working days</p>
+          <ul>
+            <li>One Spring Boot or React app</li>
+            <li>Access control, secrets, OWASP Top 10, dependencies</li>
+            <li>Written report with a ranked fix list</li>
+            <li>A 45-minute call to walk through it</li>
+          </ul>
+        </article>
+      </div>
+      <p class="price-note reveal">
+        Also: an Android app on the same backend from ₹1,49,000, and care plans after launch from ₹2,999 a month
+        (backups, updates, uptime alerts and small changes).
+        Domain, hosting, payment-gateway and Play Store fees are paid by you, at cost.
+        Working from outside India? Ask for USD pricing.
+      </p>
     </section>
 
     <!-- ============ PROCESS ============ -->
@@ -159,29 +240,58 @@
       <ol class="steps">
         <li class="step reveal">
           <span class="step-shape sh-circle"></span>
-          <span class="step-num">01</span>
+          <span class="step-num">01 · 2–3 days</span>
           <h3>Discover</h3>
-          <p>We dig into your goals, users and market to define exactly what to build.</p>
+          <p>A few questions by email or chat about your goals and users. You get a written scope and a fixed quote.</p>
         </li>
         <li class="step reveal">
           <span class="step-shape sh-triangle"></span>
-          <span class="step-num">02</span>
+          <span class="step-num">02 · about 1 week</span>
           <h3>Design</h3>
-          <p>Wireframes become polished, interactive prototypes you can click through.</p>
+          <p>Wireframes become a clickable prototype you can try on your phone before any code.</p>
         </li>
         <li class="step reveal">
           <span class="step-shape sh-square"></span>
-          <span class="step-num">03</span>
+          <span class="step-num">03 · 1–6 weeks</span>
           <h3>Build</h3>
-          <p>Clean, tested code shipped in short sprints with progress you can see weekly.</p>
+          <p>Tested code in short sprints, with a demo link you can open every week.</p>
         </li>
         <li class="step reveal">
           <span class="step-shape sh-hex"></span>
-          <span class="step-num">04</span>
-          <h3>Launch &amp; Grow</h3>
-          <p>We deploy, monitor and keep improving your product long after go-live.</p>
+          <span class="step-num">04 · launch + 30 days</span>
+          <h3>Launch &amp; care</h3>
+          <p>We deploy to your accounts, fix bugs free for 30 days, and offer a care plan after that.</p>
         </li>
       </ol>
+    </section>
+
+    <!-- ============ WORK ============ -->
+    <section class="section" id="work">
+      <div class="section-head reveal">
+        <p class="eyebrow"><span class="dot"></span> Our own products</p>
+        <h2>Things we've built <br>and shipped.</h2>
+      </div>
+
+      <div class="work">
+        <a class="work-card reveal" href="https://www.npmjs.com/package/@codedata5/shipshield" target="_blank" rel="noopener" style="--c: var(--sky)">
+          <span class="tag">Developer tool · npm</span>
+          <h3>ShipShield</h3>
+          <p>A free security scanner for apps built with AI tools. It finds leaked keys, open database rules and risky settings before you launch.</p>
+          <span class="stack">Node.js · open source</span>
+        </a>
+        <a class="work-card reveal" href="https://github.com/ceocodedata-creator/springboot-claude-kit-lite" target="_blank" rel="noopener" style="--c: var(--lime)">
+          <span class="tag">Developer kit · GitHub</span>
+          <h3>Spring Boot Kit for Claude Code</h3>
+          <p>Rules and checks that keep AI coding assistants to good Spring Boot practice. Tested against 49 planted bugs.</p>
+          <span class="stack">Java · Spring Boot</span>
+        </a>
+        <a class="work-card reveal" href="https://ceocodedata-creator.github.io/arulvaasal/" target="_blank" rel="noopener" style="--c: var(--coral)">
+          <span class="tag">Android app · with a partner</span>
+          <h3>Arulvaasal</h3>
+          <p>A Tamil-first devotional app: daily pooja, a chanting counter with family voices and a live panchangam for your city.</p>
+          <span class="stack">React · Capacitor · Android</span>
+        </a>
+      </div>
     </section>
 
     <!-- ============ WHY US ============ -->
@@ -189,17 +299,50 @@
       <div class="why-grid">
         <div class="why-title reveal">
           <p class="eyebrow"><span class="dot"></span> 5 reasons to choose codedata<span class="b5">5</span></p>
-          <h2>Built different.<br><span class="outline">On purpose.</span></h2>
-          <p class="lead">We treat every project as if it were our own product, obsessing over details,
-            performance and the people who will actually use it.</p>
+          <h2>Small studio.<br><span class="outline">Straight answers.</span></h2>
+          <p class="lead">No account managers and no surprise invoices. The person you talk to is the person who builds it.</p>
         </div>
         <ul class="why-list">
-          <li class="reveal"><b>◆</b><div><h3>Performance first</h3><p>Lighthouse-grade speed, accessibility and SEO baked in from day one.</p></div></li>
-          <li class="reveal"><b>●</b><div><h3>Design that stands out</h3><p>No templates. Every interface is crafted for your brand and your users.</p></div></li>
-          <li class="reveal"><b>▲</b><div><h3>Transparent pricing</h3><p>Clear scopes, fixed milestones and no surprise invoices.</p></div></li>
-          <li class="reveal"><b>■</b><div><h3>Long-term partner</h3><p>Maintenance, updates and new features whenever you’re ready to grow.</p></div></li>
-          <li class="reveal"><b>⬢</b><div><h3>Secure by default</h3><p>Best-practice security, backups and data privacy built into every project.</p></div></li>
+          <li class="reveal"><b>◆</b><div><h3>Fixed price</h3><p>A written scope and price before work starts. Changes are quoted in writing first.</p></div></li>
+          <li class="reveal"><b>●</b><div><h3>You own the code</h3><p>Source code and IP pass to you on full payment, deployed to accounts in your name.</p></div></li>
+          <li class="reveal"><b>▲</b><div><h3>30-day warranty</h3><p>Bugs found in the first 30 days after launch are fixed free.</p></div></li>
+          <li class="reveal"><b>■</b><div><h3>Security built in</h3><p>We build and sell security audits, so access rules, secrets and backups are checked on every project.</p></div></li>
+          <li class="reveal"><b>⬢</b><div><h3>Weekly demos</h3><p>A link you can open every week, so you see progress instead of hearing about it.</p></div></li>
         </ul>
+      </div>
+    </section>
+
+    <!-- ============ FAQ ============ -->
+    <section class="section" id="faq">
+      <div class="section-head reveal">
+        <p class="eyebrow"><span class="dot"></span> FAQ</p>
+        <h2>Before you ask.</h2>
+      </div>
+      <div class="faq">
+        <details class="reveal">
+          <summary>How do payments work?</summary>
+          <p>Up to ₹60,000: 50% to start and 50% before go-live. Above that: 40% to start, 40% at the demo milestone and 20% before go-live. Care plans are paid monthly in advance.</p>
+        </details>
+        <details class="reveal">
+          <summary>Who owns the code and the accounts?</summary>
+          <p>You do. The domain, hosting, Play Store and payment-gateway accounts are created in your name, and the source code and IP are yours on full payment.</p>
+        </details>
+        <details class="reveal">
+          <summary>What if I want changes during the project?</summary>
+          <p>Each package includes 2 revision rounds. A change in scope gets a short written quote before any work on it.</p>
+        </details>
+        <details class="reveal">
+          <summary>What happens after launch?</summary>
+          <p>Bugs are fixed free for 30 days. After that you can take a care plan (from ₹2,999 a month) or ask for changes by the hour.</p>
+        </details>
+        <details class="reveal">
+          <summary>Will you sign an NDA?</summary>
+          <p>Yes. Send yours, or ask for ours.</p>
+        </details>
+        <details class="reveal">
+          <summary>Do you build iPhone apps?</summary>
+          <p>Our focus is web and Android. If you need iOS too, ask and we'll quote it separately.</p>
+        </details>
       </div>
     </section>
 
@@ -210,10 +353,9 @@
       </div>
       <div class="cta-inner reveal">
         <h2>Have an idea?<br>Let’s <span class="hl">build</span> it.</h2>
-        <p>Tell us about your project and we’ll get back to you within one business day.</p>
-        <!-- TODO: replace with your real business email -->
-        <a class="btn btn-dark" href="mailto:hello@yourdomain.com?subject=New%20project%20inquiry">
-          hello@yourdomain.com <span aria-hidden="true">↗</span>
+        <p>Email a few lines: your business, what you need, your budget and your deadline. You'll get a reply with questions or a fixed quote, usually within one working day.</p>
+        <a class="btn btn-dark" href="mailto:ceocodedata@gmail.com?subject=New%20project%20enquiry&amp;body=Business%3A%20%0AWhat%20I%20need%3A%20%0ABudget%3A%20%0ADeadline%3A%20">
+          ceocodedata@gmail.com <span aria-hidden="true">↗</span>
         </a>
       </div>
     </section>
@@ -225,7 +367,7 @@
       <span class="logo-mark" aria-hidden="true"><i></i><b></b></span>
       <span class="logo-word">code<em>data</em><span class="logo-five">5</span></span>
     </a>
-    <p>© <span id="year"></span> codedata<span class="b5">5</span>. Websites &amp; apps, engineered with care.</p>
+    <p>© <span id="year"></span> codedata<span class="b5">5</span>. Prices in INR. · <a class="foot-link" href="privacy.html">Privacy</a></p>
     <a href="#top" class="to-top" aria-label="Back to top">↑</a>
   </footer>
 
