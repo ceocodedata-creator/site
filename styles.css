@@ -668,3 +668,138 @@ p { margin: 0; }
 @media (max-width: 560px) {
   .prices, .work { grid-template-columns: 1fr; }
 }
+
+/* ==========================================================
+   Offer + motion layer (Dec 2026)
+   ========================================================== */
+
+/* ---------- scroll progress + compact nav ---------- */
+.progress {
+  position: fixed; left: 0; right: 0; top: 0; height: 3px; z-index: 60;
+  background: linear-gradient(90deg, var(--lime), var(--coral), var(--violet));
+  transform: scaleX(0); transform-origin: left;
+}
+.nav { transition: padding 0.3s ease, background 0.3s, box-shadow 0.3s; }
+.nav.scrolled { padding-block: 10px; background: rgba(11, 11, 15, 0.88); box-shadow: 0 10px 30px -18px rgba(0, 0, 0, 0.9); }
+.nav-links a[aria-current] { color: var(--ink); }
+.nav-links a[aria-current]::after { transform: scaleX(1); }
+
+/* ---------- offer pill, banner and price extras ---------- */
+.offer-pill {
+  display: inline-flex; align-items: center; gap: 10px;
+  margin-bottom: 22px; padding: 6px 14px 6px 6px;
+  border: 1px solid rgba(212, 255, 58, 0.35); border-radius: 999px;
+  background: rgba(212, 255, 58, 0.06);
+  font-size: 14px; color: var(--ink);
+  position: relative; overflow: hidden;
+  transition: border-color 0.2s, background 0.2s;
+}
+.offer-pill b {
+  background: var(--coral); color: var(--bg);
+  padding: 3px 10px; border-radius: 999px; font-size: 12px; letter-spacing: 0.02em;
+}
+.offer-pill:hover { border-color: var(--lime); background: rgba(212, 255, 58, 0.12); }
+.offer-pill::after, .offer-tag::after, .save::after {
+  content: ""; position: absolute; inset: 0;
+  background: linear-gradient(110deg, transparent 30%, rgba(255, 255, 255, 0.35) 50%, transparent 70%);
+  transform: translateX(-120%);
+  animation: shine 3.8s ease-in-out infinite;
+}
+.offer-banner {
+  display: flex; align-items: center; gap: 22px; flex-wrap: wrap;
+  margin-bottom: 28px; padding: 20px 24px;
+  border: 1px dashed rgba(212, 255, 58, 0.4); border-radius: var(--radius);
+  background: rgba(212, 255, 58, 0.04);
+}
+.offer-banner p { color: var(--muted); font-size: 15.5px; flex: 1; min-width: 260px; }
+.offer-banner b { color: var(--ink); }
+.offer-tag {
+  position: relative; overflow: hidden;
+  background: var(--lime); color: var(--bg);
+  padding: 8px 16px; border-radius: 999px;
+  font-weight: 700; font-size: 14px; white-space: nowrap;
+}
+.price { overflow: hidden; padding-top: 52px; }
+.save {
+  position: absolute; top: 0; left: 0; right: 0;
+  padding: 7px 26px; overflow: hidden;
+  background: var(--c); color: var(--bg);
+  font-family: var(--mono); font-size: 12px; font-weight: 600; letter-spacing: 0.04em; text-transform: uppercase;
+}
+.price { border-top-width: 1px; }
+.price .was { color: var(--muted); font-size: 14px; margin-bottom: 2px; }
+.price .was s { text-decoration-color: var(--coral); text-decoration-thickness: 2px; }
+.price .num { font-variant-numeric: tabular-nums; }
+
+/* ---------- pointer spotlight on cards ---------- */
+.card, .price, .work-card { position: relative; }
+.work-card { overflow: hidden; }
+.card > *:not(.card-num), .price > *:not(.save), .work-card > * { position: relative; z-index: 1; }
+.card::after, .price::after, .work-card::after {
+  content: ""; position: absolute; inset: 0; z-index: 0; pointer-events: none;
+  background: radial-gradient(260px circle at var(--mx, 50%) var(--my, -40%), rgba(255, 255, 255, 0.07), transparent 70%);
+  opacity: 0; transition: opacity 0.3s;
+}
+.card:hover::after, .price:hover::after, .work-card:hover::after { opacity: 1; }
+
+/* ---------- 3D tilt ---------- */
+.tilt.in {
+  transform: perspective(900px) rotateX(var(--rx, 0deg)) rotateY(var(--ry, 0deg)) translateY(var(--ty, 0px));
+  transition: transform 0.18s ease-out, border-color 0.3s, opacity 0.8s ease;
+}
+.work-card:hover { transform: none; }
+.tilt.in:hover { --ty: -6px; border-color: var(--c); }
+
+/* ---------- buttons follow the pointer a little ---------- */
+.btn { transition: transform 0.2s ease, box-shadow 0.2s ease, background 0.2s, translate 0.25s ease-out; }
+
+/* ---------- marquee pauses on hover ---------- */
+.marquee:hover .marquee-track { animation-play-state: paused; }
+
+/* ---------- motion that only runs when the visitor allows it ---------- */
+@media (prefers-reduced-motion: no-preference) {
+  /* headline words rise in one after another */
+  .split .w {
+    display: inline-block;
+    animation: rise 0.8s cubic-bezier(.2, .8, .2, 1) both;
+    animation-delay: calc(0.12s + var(--i) * 0.09s);
+  }
+  .hero .lead, .hero-cta, .offer-pill, .hero .eyebrow { animation: fade-up 0.8s ease both; }
+  .offer-pill { animation-delay: 0s; }
+  .hero .eyebrow { animation-delay: 0.05s; }
+  .hero .lead { animation-delay: 0.65s; }
+  .hero-cta { animation-delay: 0.8s; }
+  .hero-art { animation: pop-in 1s cubic-bezier(.2, .8, .2, 1) 0.3s both; }
+
+  /* code card types itself, line by line */
+  .code-card code.typing .ln {
+    display: inline-block;
+    clip-path: inset(0 100% 0 0);
+    animation: type calc(var(--n) * 0.035s) steps(var(--n)) forwards;
+    animation-delay: calc(1s + var(--i) * 0.42s);
+  }
+
+  /* the process line draws itself, the steps pop */
+  .steps::before { transform: scaleX(0); transform-origin: left; transition: transform 1.6s cubic-bezier(.6, 0, .2, 1); }
+  .steps.in::before { transform: scaleX(1); }
+  .step.in .step-shape { animation: pop 0.6s cubic-bezier(.34, 1.56, .64, 1) both; animation-delay: inherit; }
+
+  /* the logo dot breathes */
+  .eyebrow .dot { animation: breathe 2.4s ease-in-out infinite; }
+
+  /* the CTA button gently bobs */
+  .cta .btn-dark { animation: float 3.2s ease-in-out infinite; }
+}
+
+@keyframes rise { from { opacity: 0; transform: translateY(0.6em) rotate(2deg); filter: blur(6px); } to { opacity: 1; transform: none; filter: none; } }
+@keyframes fade-up { from { opacity: 0; transform: translateY(16px); } to { opacity: 1; transform: none; } }
+@keyframes pop-in { from { opacity: 0; transform: scale(0.85) rotate(-4deg); } to { opacity: 1; transform: none; } }
+@keyframes type { to { clip-path: inset(0 0 0 0); } }
+@keyframes pop { from { transform: scale(0.3) rotate(-30deg); opacity: 0; } to { transform: none; opacity: 1; } }
+@keyframes breathe { 50% { box-shadow: 0 0 0 8px rgba(212, 255, 58, 0.05); } }
+@keyframes shine { 0%, 60% { transform: translateX(-120%); } 100% { transform: translateX(120%); } }
+
+@media (max-width: 560px) {
+  .offer-pill { font-size: 13px; }
+  .offer-banner { padding: 18px; }
+}

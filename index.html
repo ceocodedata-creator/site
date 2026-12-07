@@ -26,12 +26,13 @@
     "email": "ceocodedata@gmail.com",
     "description": "Fixed-price websites, Spring Boot + React web apps, Android apps and code security audits.",
     "areaServed": "IN",
-    "priceRange": "₹19,999–₹2,49,000+",
+    "priceRange": "₹11,999–₹1,49,000+",
     "knowsAbout": ["Java", "Spring Boot", "React", "TypeScript", "Android", "PostgreSQL", "Web security"]
   }
   </script>
 </head>
 <body>
+  <div class="progress" id="progress" aria-hidden="true"></div>
 
   <!-- ============ NAV ============ -->
   <header class="nav" id="top">
@@ -55,12 +56,15 @@
     <!-- ============ HERO ============ -->
     <section class="hero">
       <div class="hero-copy">
+        <a href="#pricing" class="offer-pill"><b>40% off</b> Founding-client offer: websites from ₹14,999 <span aria-hidden="true">→</span></a>
         <p class="eyebrow"><span class="dot"></span> Web &amp; Android development studio</p>
-        <h1>
-          Booking-ready
-          <span class="hl">websites</span> &amp;
-          <span class="hl hl-alt">apps</span>,
-          at a fixed price.
+        <h1 class="split">
+          <span class="w" style="--i:0">Booking-ready</span>
+          <span class="w" style="--i:1"><span class="hl">websites</span></span>
+          <span class="w" style="--i:2">&amp;</span>
+          <span class="w" style="--i:3"><span class="hl hl-alt">apps</span>,</span>
+          <span class="w" style="--i:4">at a</span>
+          <span class="w" style="--i:5">fixed price.</span>
         </h1>
         <p class="lead">
           codedata<span class="b5">5</span> is a small, engineer-led studio. We build websites with
@@ -172,14 +176,21 @@ codedata<span class="n">5</span>.<span class="f">ship</span>(project);<span clas
     <!-- ============ PRICING ============ -->
     <section class="section" id="pricing">
       <div class="section-head reveal">
-        <p class="eyebrow"><span class="dot"></span> Pricing</p>
-        <h2>Fixed prices, <br>written before we start.</h2>
+        <p class="eyebrow"><span class="dot"></span> Founding-client offer</p>
+        <h2>40% off every package, <br>until 31 March 2027.</h2>
+      </div>
+
+      <div class="offer-banner reveal">
+        <span class="offer-tag">Founding-client offer</span>
+        <p>We're building our client portfolio. Book any package by <b>31 March 2027</b> and pay the founding price, 40% below our standard rate. In return, we ask for an honest testimonial and permission to show the finished work.</p>
       </div>
 
       <div class="prices">
-        <article class="price reveal" style="--c: var(--lime)">
+        <article class="price reveal tilt" style="--c: var(--lime)">
+          <span class="save">Save ₹10,000</span>
           <h3>Launch Site</h3>
-          <p class="amount">₹24,999</p>
+          <p class="was">Standard <s>₹24,999</s></p>
+          <p class="amount">₹<span class="num" data-count="14999">14,999</span></p>
           <p class="when">7–10 working days</p>
           <ul>
             <li>Up to 5 pages, custom design, mobile-first</li>
@@ -188,9 +199,11 @@ codedata<span class="n">5</span>.<span class="f">ship</span>(project);<span clas
             <li>2 revision rounds, 30-day bug fixes</li>
           </ul>
         </article>
-        <article class="price reveal featured" style="--c: var(--coral)">
+        <article class="price reveal featured tilt" style="--c: var(--coral)">
+          <span class="save">Most popular · save ₹24,000</span>
           <h3>Booking &amp; Payments Site</h3>
-          <p class="amount">₹59,999</p>
+          <p class="was">Standard <s>₹59,999</s></p>
+          <p class="amount">₹<span class="num" data-count="35999">35,999</span></p>
           <p class="when">15–20 working days</p>
           <ul>
             <li>Everything in Launch Site, up to 10 pages</li>
@@ -199,9 +212,11 @@ codedata<span class="n">5</span>.<span class="f">ship</span>(project);<span clas
             <li>Email and WhatsApp alerts, privacy policy</li>
           </ul>
         </article>
-        <article class="price reveal" style="--c: var(--violet)">
+        <article class="price reveal tilt" style="--c: var(--violet)">
+          <span class="save">Save ₹1,00,000</span>
           <h3>Web App MVP</h3>
-          <p class="amount"><small>from</small> ₹2,49,000</p>
+          <p class="was">Standard <s>from ₹2,49,000</s></p>
+          <p class="amount"><small>from</small> ₹<span class="num" data-count="149000">1,49,000</span></p>
           <p class="when">6–8 weeks</p>
           <ul>
             <li>Written scope and a clickable prototype first</li>
@@ -210,9 +225,11 @@ codedata<span class="n">5</span>.<span class="f">ship</span>(project);<span clas
             <li>Docker deploy, tests, code and IP handed over</li>
           </ul>
         </article>
-        <article class="price reveal" style="--c: var(--sky)">
+        <article class="price reveal tilt" style="--c: var(--sky)">
+          <span class="save">Save ₹8,000</span>
           <h3>Code &amp; Security Audit</h3>
-          <p class="amount">₹19,999</p>
+          <p class="was">Standard <s>₹19,999</s></p>
+          <p class="amount">₹<span class="num" data-count="11999">11,999</span></p>
           <p class="when">5 working days</p>
           <ul>
             <li>One Spring Boot or React app</li>
@@ -223,8 +240,9 @@ codedata<span class="n">5</span>.<span class="f">ship</span>(project);<span clas
         </article>
       </div>
       <p class="price-note reveal">
-        Also: an Android app on the same backend from ₹1,49,000, and care plans after launch from ₹2,999 a month
-        (backups, updates, uptime alerts and small changes).
+        Also at the founding price: an Android app on the same backend from ₹89,000 (standard ₹1,49,000), and care plans
+        after launch from ₹1,799 a month (standard ₹2,999) for backups, updates, uptime alerts and small changes.
+        Prices in INR.
         Domain, hosting, payment-gateway and Play Store fees are paid by you, at cost.
         Working from outside India? Ask for USD pricing.
       </p>
@@ -237,7 +255,7 @@ codedata<span class="n">5</span>.<span class="f">ship</span>(project);<span clas
         <h2>A clear process, <br>from idea to launch.</h2>
       </div>
 
-      <ol class="steps">
+      <ol class="steps draw">
         <li class="step reveal">
           <span class="step-shape sh-circle"></span>
           <span class="step-num">01 · 2–3 days</span>
@@ -273,19 +291,19 @@ codedata<span class="n">5</span>.<span class="f">ship</span>(project);<span clas
       </div>
 
       <div class="work">
-        <a class="work-card reveal" href="https://www.npmjs.com/package/@codedata5/shipshield" target="_blank" rel="noopener" style="--c: var(--sky)">
+        <a class="work-card reveal tilt" href="https://www.npmjs.com/package/@codedata5/shipshield" target="_blank" rel="noopener" style="--c: var(--sky)">
           <span class="tag">Developer tool · npm</span>
           <h3>ShipShield</h3>
           <p>A free security scanner for apps built with AI tools. It finds leaked keys, open database rules and risky settings before you launch.</p>
           <span class="stack">Node.js · open source</span>
         </a>
-        <a class="work-card reveal" href="https://github.com/ceocodedata-creator/springboot-claude-kit-lite" target="_blank" rel="noopener" style="--c: var(--lime)">
+        <a class="work-card reveal tilt" href="https://github.com/ceocodedata-creator/springboot-claude-kit-lite" target="_blank" rel="noopener" style="--c: var(--lime)">
           <span class="tag">Developer kit · GitHub</span>
           <h3>Spring Boot Kit for Claude Code</h3>
           <p>Rules and checks that keep AI coding assistants to good Spring Boot practice. Tested against 49 planted bugs.</p>
           <span class="stack">Java · Spring Boot</span>
         </a>
-        <a class="work-card reveal" href="https://ceocodedata-creator.github.io/arulvaasal/" target="_blank" rel="noopener" style="--c: var(--coral)">
+        <a class="work-card reveal tilt" href="https://ceocodedata-creator.github.io/arulvaasal/" target="_blank" rel="noopener" style="--c: var(--coral)">
           <span class="tag">Android app · with a partner</span>
           <h3>Arulvaasal</h3>
           <p>A Tamil-first devotional app: daily pooja, a chanting counter with family voices and a live panchangam for your city.</p>
@@ -319,9 +337,13 @@ codedata<span class="n">5</span>.<span class="f">ship</span>(project);<span clas
         <h2>Before you ask.</h2>
       </div>
       <div class="faq">
+        <details class="reveal" open>
+          <summary>What is the founding-client offer?</summary>
+          <p>Every package costs 40% less than our standard rate if you book it by 31 March 2027. In return we ask for an honest testimonial and permission to show the finished work. Projects booked before that date keep the founding price even if the work finishes later.</p>
+        </details>
         <details class="reveal">
           <summary>How do payments work?</summary>
-          <p>Up to ₹60,000: 50% to start and 50% before go-live. Above that: 40% to start, 40% at the demo milestone and 20% before go-live. Care plans are paid monthly in advance.</p>
+          <p>Up to ₹36,000: 50% to start and 50% before go-live. Above that: 40% to start, 40% at the demo milestone and 20% before go-live. Care plans are paid monthly in advance.</p>
         </details>
         <details class="reveal">
           <summary>Who owns the code and the accounts?</summary>
@@ -333,7 +355,7 @@ codedata<span class="n">5</span>.<span class="f">ship</span>(project);<span clas
         </details>
         <details class="reveal">
           <summary>What happens after launch?</summary>
-          <p>Bugs are fixed free for 30 days. After that you can take a care plan (from ₹2,999 a month) or ask for changes by the hour.</p>
+          <p>Bugs are fixed free for 30 days. After that you can take a care plan (from ₹1,799 a month at the founding price) or ask for changes by the hour.</p>
         </details>
         <details class="reveal">
           <summary>Will you sign an NDA?</summary>
